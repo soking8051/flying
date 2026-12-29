@@ -9,3 +9,4 @@ vless://7078757e-f676-4dbc-8264-5905f50b2556@35.201.237.248:443?encryption=none&
 vless://7078757e-f676-4dbc-8264-5905f50b2556@104.17.144.128:443?encryption=none&security=tls&sni=hff.highfly2.kdns.fr&type=ws&host=hff.highfly2.kdns.fr&path=%2f7078757e-f676-4dbc-8264-5905f50b2556#WS-11
 vless://7078757e-f676-4dbc-8264-5905f50b2556@104.18.79.55:443?encryption=none&security=tls&sni=hff.highfly2.kdns.fr&type=ws&host=hff.highfly2.kdns.fr&path=%2f7078757e-f676-4dbc-8264-5905f50b2556#CF-20
 vless://7078757e-f676-4dbc-8264-5905f50b2556@35.189.187.249:443?encryption=none&security=tls&sni=hff.highfly2.kdns.fr&type=ws&host=hff.highfly2.kdns.fr&path=%2f7078757e-f676-4dbc-8264-5905f50b2556#%e5%ae%9d%e5%b2%9b%e6%ad%a3%e5%a6%b9-02
+vless://7078757e-f676-4dbc-8264-5905f50b2556@166.88.11.74:8443?encryption=none&security=tls&sni=hff.highfly2.kdns.fr&type=ws&host=hff.highfly2.kdns.fr&path=%2f7078757e-f676-4dbc-8264-5905f50b2556#HK%e2%80%baHKG
